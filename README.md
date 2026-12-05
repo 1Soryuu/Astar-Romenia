@@ -1,30 +1,30 @@
 # 🧠 Busca A\* em Python — Mapa da Romênia
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Algoritmo-A\*-orange?style=for-the-badge](https://img.shields.io/badge/Algoritmo-A*-orange?style=for-the-badge)" alt="Algoritmo A\*">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=for-the-badge](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=for-the-badge)" alt="Status">
-&#x20; \<img src="[https://img.shields.io/badge/Instituição-FATEC-red?style=for-the-badge](https://img.shields.io/badge/Instituição-FATEC-red?style=for-the-badge)" alt="FATEC">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Algoritmo-A%2A-orange?style=for-the-badge" alt="Algoritmo A*">
+  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Institui%C3%A7%C3%A3o-FATEC-red?style=for-the-badge" alt="FATEC">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Implementação passo a passo do algoritmo de busca A\* (A-Estrela), utilizando Python e o mapa rodoviário da Romênia.\</strong>
-\</p>
+<p align="center">
+  <strong>Implementação passo a passo do algoritmo de busca A* (A-Estrela), utilizando Python e o mapa rodoviário da Romênia.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="#-sobre-o-projeto">Sobre\</a> •
-&#x20; \<a href="#-objetivos">Objetivos\</a> •
-&#x20; \<a href="#-funcionamento-do-algoritmo">Algoritmo\</a> •
-&#x20; \<a href="#-estrutura-do-projeto">Estrutura\</a> •
-&#x20; \<a href="#-como-executar">Execução\</a> •
-&#x20; \<a href="#-desafios-práticos">Desafios\</a>
-\</p>
+<p align="center">
+  <a href="#-sobre-o-projeto">Sobre</a> •
+  <a href="#-objetivos">Objetivos</a> •
+  <a href="#-funcionamento-do-algoritmo-a">Algoritmo</a> •
+  <a href="#-estrutura-do-projeto">Estrutura</a> •
+  <a href="#-como-executar">Execução</a> •
+  <a href="#-desafios-práticos">Desafios</a>
+</p>
 
 ---
 
 ## 📖 Sobre o Projeto
 
-Este projeto apresenta a implementação progressiva do algoritmo de busca *A (A-Estrela)*\* utilizando a linguagem Python, desenvolvido como atividade acadêmica da disciplina de Engenharia de Software da Faculdade de Tecnologia (FATEC).
+Este projeto apresenta a implementação progressiva do algoritmo de busca **A\* (A-Estrela)** utilizando a linguagem Python, desenvolvido como atividade acadêmica da disciplina de Engenharia de Software da Faculdade de Tecnologia (FATEC).
 
 O estudo utiliza o mapa rodoviário da Romênia como representação de um grafo, no qual cada cidade corresponde a um nó e cada estrada representa uma conexão com um custo em quilômetros.
 
@@ -52,9 +52,9 @@ O algoritmo A\* é um método de busca informada utilizado para encontrar caminh
 
 Sua escolha de caminho é orientada por uma função de avaliação:
 
-[
+$$
 f(n) = g(n) + h(n)
-]
+$$
 
 Onde:
 
@@ -160,11 +160,11 @@ Astar-Romenia/
 | `a_estrela.py`       | Reúne a implementação completa do algoritmo.                      |
 | `desafio1.py`        | Contém exercícios práticos relacionados à exploração dos dados.   |
 
-**Observação:** os arquivos `desafio2.py` até `desafio6.py` estão previstos para complementar os exercícios e serão adicionados ao repositório após sua implementação.
+> **Observação:** os arquivos `desafio2.py` a `desafio6.py` estão previstos para complementar os exercícios e serão adicionados ao repositório após sua implementação.
 
 ## 📚 Etapas de Desenvolvimento
 
-O projeto foi dividido em seis fases principais, seguindo uma evolução gradual da lógica de programação até o algoritmo completo.
+O projeto foi dividido em sete fases (de 0 a 6), seguindo uma evolução gradual da lógica de programação até o algoritmo completo.
 
 | Fase | Tema                     | Conteúdo estudado                                             |
 | ---- | ------------------------ | ------------------------------------------------------------- |
@@ -176,7 +176,7 @@ O projeto foi dividido em seis fases principais, seguindo uma evolução gradual
 | 5    | Busca A\*                | Laço `while`, controle da fronteira e teste de objetivo.      |
 | 6    | Programa completo        | Integração das funções, parâmetros e execução principal.      |
 
-Cada fase foi desenvolvida em um arquivo independente para facilitar a compreensão, os testes e a comparação entre as etapas.
+Cada fase (a partir da 1) foi desenvolvida em um arquivo independente para facilitar a compreensão, os testes e a comparação entre as etapas.
 
 ## 🧩 Desafios Práticos
 
@@ -302,7 +302,7 @@ O desenvolvimento foi organizado em commits progressivos, permitindo acompanhar 
 
 RUSSELL, Stuart; NORVIG, Peter. **Inteligência Artificial**. 3. ed. Rio de Janeiro: Elsevier, 2013. Capítulo 3.
 
-Material de apoio: *Busca A* em Python — passo a passo, de Arad a Bucareste. Roteiro acadêmico da disciplina de Engenharia de Software.
+Material de apoio: *Busca A\* em Python — passo a passo, de Arad a Bucareste*. Roteiro acadêmico da disciplina de Engenharia de Software.
 
 ## 👨‍💻 Autor
 
@@ -314,6 +314,10 @@ GitHub: [@1Soryuu](https://github.com/1Soryuu)
 
 ---
 
-\<p align="center">   Desenvolvido para fins acadêmicos e de aprendizagem em Engenharia de Software. \</p>
+<p align="center">
+  Desenvolvido para fins acadêmicos e de aprendizagem em Engenharia de Software.
+</p>
 
-\<p align="center">   \<strong>Estudando algoritmos, estruturas de dados e inteligência artificial com Python.\</strong> \</p>
+<p align="center">
+  <strong>Estudando algoritmos, estruturas de dados e inteligência artificial com Python.</strong>
+</p>
